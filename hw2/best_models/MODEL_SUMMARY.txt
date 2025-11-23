@@ -1,0 +1,36 @@
+BEST MODELS SUMMARY
+==================
+
+Generated: 2025-10-19 16:11:57
+
+BEST MODEL FOR EACH ARCHITECTURE:
+----------------------------------------
+CNN:
+  File: BEST_CNN_overall.h5
+  Learning Rate: 0.001
+  Test Accuracy: 0.9909
+  F1 Score (Weighted): 0.9909
+  AUC Score: 1.0000
+
+DNN:
+  File: BEST_DNN_overall.h5
+  Learning Rate: 0.001
+  Test Accuracy: 0.9761
+  F1 Score (Weighted): 0.9761
+  AUC Score: 0.9995
+
+ResNet:
+  File: BEST_ResNet_overall.h5
+  Learning Rate: 0.01
+  Test Accuracy: 0.9917
+  F1 Score (Weighted): 0.9917
+  AUC Score: 0.9999
+
+OVERALL BEST MODEL:
+--------------------
+Architecture: ResNet
+File: BEST_OVERALL_MODEL.h5
+Learning Rate: 0.01
+Test Accuracy: 0.9917
+F1 Score (Weighted): 0.9917
+AUC Score: 0.9999

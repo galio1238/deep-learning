@@ -1,0 +1,149 @@
+{
+  "all_results": [
+    {
+      "model_name": "CNN",
+      "learning_rate": 0.1,
+      "test_accuracy": 0.11349999904632568,
+      "f1_weighted": 0.023138302649304,
+      "f1_macro": 0.0203861697350696,
+      "auc_score": 0.5,
+      "model_path": "best_models/CNN_lr0.1.h5",
+      "plot_path": "plots/CNN_lr0.1_training_history.png"
+    },
+    {
+      "model_name": "CNN",
+      "learning_rate": 0.01,
+      "test_accuracy": 0.10100000351667404,
+      "f1_weighted": 0.018530426884650317,
+      "f1_macro": 0.01834695731153497,
+      "auc_score": 0.5,
+      "model_path": "best_models/CNN_lr0.01.h5",
+      "plot_path": "plots/CNN_lr0.01_training_history.png"
+    },
+    {
+      "model_name": "CNN",
+      "learning_rate": 0.001,
+      "test_accuracy": 0.9908999800682068,
+      "f1_weighted": 0.9909048170278958,
+      "f1_macro": 0.9907864602636117,
+      "auc_score": 0.999951159129206,
+      "model_path": "best_models/CNN_lr0.001.h5",
+      "best_model_path": "best_models/BEST_CNN_overall.h5",
+      "plot_path": "plots/CNN_lr0.001_training_history.png"
+    },
+    {
+      "model_name": "DNN",
+      "learning_rate": 0.1,
+      "test_accuracy": 0.20630000531673431,
+      "f1_weighted": 0.13018014134837513,
+      "f1_macro": 0.11778634598943767,
+      "auc_score": 0.6094007299825972,
+      "model_path": "best_models/DNN_lr0.1.h5",
+      "plot_path": "plots/DNN_lr0.1_training_history.png"
+    },
+    {
+      "model_name": "DNN",
+      "learning_rate": 0.01,
+      "test_accuracy": 0.9599000215530396,
+      "f1_weighted": 0.9598971107575522,
+      "f1_macro": 0.9593416885474882,
+      "auc_score": 0.9980248109395279,
+      "model_path": "best_models/DNN_lr0.01.h5",
+      "plot_path": "plots/DNN_lr0.01_training_history.png"
+    },
+    {
+      "model_name": "DNN",
+      "learning_rate": 0.001,
+      "test_accuracy": 0.9761000275611877,
+      "f1_weighted": 0.9760822572813784,
+      "f1_macro": 0.9757852462378158,
+      "auc_score": 0.9994586809948187,
+      "model_path": "best_models/DNN_lr0.001.h5",
+      "best_model_path": "best_models/BEST_DNN_overall.h5",
+      "plot_path": "plots/DNN_lr0.001_training_history.png"
+    },
+    {
+      "model_name": "ResNet",
+      "learning_rate": 0.1,
+      "test_accuracy": 0.9060999751091003,
+      "f1_weighted": 0.9129510129527334,
+      "f1_macro": 0.9105783473859497,
+      "auc_score": 0.9958660473273683,
+      "model_path": "best_models/ResNet_lr0.1.h5",
+      "plot_path": "plots/ResNet_lr0.1_training_history.png"
+    },
+    {
+      "model_name": "ResNet",
+      "learning_rate": 0.01,
+      "test_accuracy": 0.9916999936103821,
+      "f1_weighted": 0.9917044130654851,
+      "f1_macro": 0.9917015871597975,
+      "auc_score": 0.9999345552292254,
+      "model_path": "best_models/ResNet_lr0.01.h5",
+      "best_model_path": "best_models/BEST_ResNet_overall.h5",
+      "overall_best_path": "best_models/BEST_OVERALL_MODEL.h5",
+      "plot_path": "plots/ResNet_lr0.01_training_history.png"
+    },
+    {
+      "model_name": "ResNet",
+      "learning_rate": 0.001,
+      "test_accuracy": 0.9751999974250793,
+      "f1_weighted": 0.9750433668709982,
+      "f1_macro": 0.9747554027127497,
+      "auc_score": 0.9998761895585525,
+      "model_path": "best_models/ResNet_lr0.001.h5",
+      "plot_path": "plots/ResNet_lr0.001_training_history.png"
+    }
+  ],
+  "best_models": {
+    "best_by_architecture": {
+      "CNN": {
+        "model_name": "CNN",
+        "learning_rate": 0.001,
+        "test_accuracy": 0.9908999800682068,
+        "f1_weighted": 0.9909048170278958,
+        "f1_macro": 0.9907864602636117,
+        "auc_score": 0.999951159129206,
+        "model_path": "best_models/CNN_lr0.001.h5",
+        "best_model_path": "best_models/BEST_CNN_overall.h5",
+        "plot_path": "plots/CNN_lr0.001_training_history.png"
+      },
+      "DNN": {
+        "model_name": "DNN",
+        "learning_rate": 0.001,
+        "test_accuracy": 0.9761000275611877,
+        "f1_weighted": 0.9760822572813784,
+        "f1_macro": 0.9757852462378158,
+        "auc_score": 0.9994586809948187,
+        "model_path": "best_models/DNN_lr0.001.h5",
+        "best_model_path": "best_models/BEST_DNN_overall.h5",
+        "plot_path": "plots/DNN_lr0.001_training_history.png"
+      },
+      "ResNet": {
+        "model_name": "ResNet",
+        "learning_rate": 0.01,
+        "test_accuracy": 0.9916999936103821,
+        "f1_weighted": 0.9917044130654851,
+        "f1_macro": 0.9917015871597975,
+        "auc_score": 0.9999345552292254,
+        "model_path": "best_models/ResNet_lr0.01.h5",
+        "best_model_path": "best_models/BEST_ResNet_overall.h5",
+        "overall_best_path": "best_models/BEST_OVERALL_MODEL.h5",
+        "plot_path": "plots/ResNet_lr0.01_training_history.png"
+      }
+    },
+    "overall_best": {
+      "model_name": "ResNet",
+      "learning_rate": 0.01,
+      "test_accuracy": 0.9916999936103821,
+      "f1_weighted": 0.9917044130654851,
+      "f1_macro": 0.9917015871597975,
+      "auc_score": 0.9999345552292254,
+      "model_path": "best_models/ResNet_lr0.01.h5",
+      "best_model_path": "best_models/BEST_ResNet_overall.h5",
+      "overall_best_path": "best_models/BEST_OVERALL_MODEL.h5",
+      "plot_path": "plots/ResNet_lr0.01_training_history.png"
+    }
+  },
+  "timestamp": "2025-10-19T16:11:57.252826"
+}
